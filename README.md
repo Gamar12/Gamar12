@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi 👋 I'm Roman Matsak
 
-<!--
-**Gamar12/Gamar12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Frontend Engineer specializing in building scalable web applications using the Vue.js ecosystem.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Vue.js
+- Nuxt 3
+- TypeScript
+- JavaScript
+- Pinia / Vuex
+- WebSocket / Socket.io
+- TailwindCSS
+- Docker
+- REST APIs
+
+## 🧩 What I build
+
+- Real-time applications
+- Chat systems
+- Live queue platforms
+- Internal business tools
+- Dashboards and management interfaces
+
+## 📦 Featured Projects
+
+### Office Manager
+Internal platform for managing company workflows.
+
+Features:
+- Google Sheets integration
+- reporting automation
+- dashboard UI
+- file uploads
+- JWT authentication
+
+Tech:
+Nuxt 3 • Vue 3 • TypeScript • Pinia • Docker
+
+---
+
+### Real-time Chat Platform
+
+Real-time messaging interface with operator queue system.
+
+Tech:
+Vue 2 • Vuex • WebSocket • Element UI
+
+---
+
+## 🌍 Connect with me
+
+LinkedIn  
+https://www.linkedin.com/in/roman-matsak-ba5959187/
+
+Email  
+romagamar12@gmail.com
