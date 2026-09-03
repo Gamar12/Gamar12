@@ -24,7 +24,7 @@ Senior Frontend Engineer specializing in building scalable web applications usin
 
 ## 📦 Featured Projects
 
-### Office Manager
+### Internal business platform
 Internal platform for managing company workflows.
 
 Features:
@@ -39,7 +39,7 @@ Nuxt 3 • Vue 3 • TypeScript • Pinia • Docker
 
 ---
 
-### Real-time Chat Platform
+### Real-time communication platform
 
 Real-time messaging interface with operator queue system.
 
